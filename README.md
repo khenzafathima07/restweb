@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+```
 * {
    box-sizing: border-box;
 }
@@ -481,7 +482,7 @@ body {
        height: 280px;
    }
 }
-
+```
 ## OUTPUT:
 <img width="1037" height="592" alt="Screenshot 2026-12-13 211758" src="https://github.com/user-attachments/assets/703445c9-1b24-4975-a03b-286c0ef1cb72" />
 <img width="1028" height="597" alt="Screenshot 2026-12-13 211827" src="https://github.com/user-attachments/assets/7abe059e-57d2-4aa7-8139-d1ed6c42c676" />
